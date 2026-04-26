@@ -1,0 +1,11 @@
+[project]
+name = "web-app-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.2.15",
+    "longchain>=0.4.2",
+    "streamlit>=1.56.0",
+]
